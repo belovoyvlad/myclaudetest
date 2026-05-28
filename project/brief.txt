@@ -1,0 +1,411 @@
+
+
+
+
+
+
+
+
+
+
+Homepage Concept Brief
+quantum-future.org
+Strategic homepage concept brief for initial design direction
+
+1. Purpose
+This is a homepage concept brief, not a rigid wireframe.
+The goal is to give the designer enough strategic context, homepage structure, working content, and creative guardrails to produce a strong first homepage concept for quantum-future.org.
+The structure, narrative priorities, Phase 2 modularity, and section intent are important. The visual execution is open. If there is a stronger composition that preserves the strategy, the designer should propose it.
+The copy below is working content for design direction, not final locked website copy. Exact wording, CTAs, and Phase 2 product language may be refined after the first concept and after QFL confirms platform readiness.
+2. Context
+Quantum Future Limited (QFL) is the commercial arm of the QRL ecosystem.
+The site at quantum-future.org is QFL’s commercial conversion surface. It should not feel like a Web3 protocol site, a retail crypto site, or a generic SaaS marketing site. It should feel like a serious enterprise security / post-quantum infrastructure company.
+Primary audience:
+•  CISOs
+•  Heads of Cryptography
+•  Security and procurement leads
+•  Regulated digital infrastructure teams
+•  Crypto exchanges and custodians
+•  Regulated financial institutions
+•  Enterprise technology vendors
+The homepage has one job:
+Convince an institutional buyer, in the first scroll, that QFL is credible enough for a scoping conversation.
+
+QFL should be presented through two commercial paths:
+•  Phase 1 — Cryptographic Discovery &amp; Risk Assessment. The stable commercial entry point.
+•  Phase 2 — Post-Quantum Attestation Layer. A platform layer in development / early commercial positioning. For the homepage concept, Phase 2 should be included, while the layout should remain flexible enough that this section can be simplified or removed later if needed.
+3. Design posture
+The homepage should feel:
+•  institutional
+•  cinematic
+•  technically credible
+•  post-quantum specific
+•  procurement-grade
+•  premium
+•  serious, but not static
+The homepage should sit somewhere between:
+•  the technical credibility of PQShield / Trail of Bits;
+•  the institutional tone of Anchorage Digital;
+•  the clear motion and product storytelling of Linear / Cloudflare / Stripe.
+It should not feel like:
+•  a movie studio website
+•  a Web3 protocol landing page
+•  a retail crypto project
+•  a generic AI/SaaS template
+•  a hacker/cyber fear site
+Motion is welcome, but it should be considered motion: cinematic enough to feel modern and premium, restrained enough that a procurement reviewer reads the page as serious.
+Motion should clarify architecture, sequence, urgency, and evidence. It should not be decoration.
+4. Recommended homepage flow
+This is the intended narrative flow. It is not a rigid wireframe.
+•  Hero
+•  Technical &amp; Operational Foundations
+•  How QFL helps
+•  Phase 1 Discovery methodology
+•  From assessment to evidence
+•  Who QFL helps
+•  Trust and procurement readiness
+•  Why this matters now
+•  Resources
+•  Final CTA
+If the designer sees a stronger visual composition that preserves the strategy, they should propose it.
+Homepage sections and working content
+The sections below define the intended hero through final CTA flow of the homepage. Each section gives the designer its purpose, working copy, and direction.
+Section 1 — Hero
+Purpose
+Introduce QFL as the commercial post-quantum security layer for regulated digital infrastructure. The hero should communicate both immediate Discovery work and the broader evidence/attestation direction without overclaiming Phase 2 maturity.
+Working copy
+EYEBROW
+Post-quantum cryptographic discovery and attestation
+HEADLINE
+Discover cryptographic exposure.
+Build evidence for the post-quantum transition.
+SUBHEADLINE
+QFL helps regulated organisations identify quantum-vulnerable cryptographic exposure and prepare for the post-quantum transition.
+SUPPORTING MICROCOPY
+Built for institutional environments where signatures, records, custody flows, and compliance evidence need to remain trusted beyond today’s cryptographic assumptions.
+PRIMARY CTA
+Request Discovery scoping
+SECONDARY CTA
+Explore Attestation Layer
+TERTIARY LINK
+Read the methodology
+ALGORITHM STRIP
+XMSS · ML-DSA · ML-KEM · SLH-DSA
+Mapped to NIST IR 8547 and FIPS 203 / 204 / 205 where relevant.
+Suggested placement: bottom strip of the hero, immediately below the CTAs.
+Design direction
+The hero should feel cinematic and premium, but the text and CTAs must remain instantly readable.
+Suggested visual territory:
+•  abstract cryptographic field;
+•  hexagonal QFL brand lattice;
+•  primitive-node wireframe;
+•  encrypted-record particles resolving into structure;
+•  subtle motion that feels like infrastructure, not entertainment.
+Avoid full movie-trailer treatment, glitch effects, cyber-hacker visuals, spinning coins, or token imagery.
+Section 2 — Technical &amp; Operational Foundations
+Purpose
+Establish credibility early without relying on one person’s profile. The credibility should come from multiple signals: primitive-level specificity, NIST-aligned methodology, QRL provenance, senior cryptographic review, and optionally a named PhD cryptographer.
+Working copy
+SECTION LABEL
+Technical &amp; Operational Foundations
+HEADLINE
+Built on cryptographic specificity, not generic quantum claims.
+SHORT INTRO
+QFL’s commercial work is grounded in named primitives, NIST-aligned methodology, senior cryptographic review, and the operational post-quantum provenance of the QRL ecosystem.
+Credibility tiles
+SENIOR CRYPTOGRAPHIC REVIEW
+Technical claims, methodology, and primitive mappings are reviewed by post-quantum cryptographic expertise.
+QRL XMSS PROVENANCE SINCE 2018
+The QRL ecosystem has operated with XMSS post-quantum signature protection since mainnet launch.
+NIST-ALIGNED METHODOLOGY
+Discovery work is structured against NIST IR 8547 migration guidance and post-quantum transition expectations.
+PRIMITIVE-LEVEL DISCLOSURE
+The site references specific post-quantum cryptographic schemes — including XMSS, ML-DSA, ML-KEM, and SLH-DSA — alongside their associated NIST and FIPS standards mappings.
+OPTIONAL NAMED EXPERT TILE
+Reviewed by [Name], PhD cryptographer
+[Credential line] · [LinkedIn / publication links]
+Design direction
+This should be a compact credibility band, not a full personality profile section.
+The named expert tile should be modular. If the profile is confirmed, it appears as one tile. If not, the section should still work with the other credibility signals.
+Section 3 — How QFL helps
+Purpose
+Explain the commercial path: QFL starts with cryptographic discovery and extends toward verifiable post-quantum evidence through attestation.
+This section should make the Phase 1 / Phase 2 relationship clear without making Phase 2 a hard dependency.
+Working copy
+EYEBROW
+How QFL helps
+HEADLINE
+From cryptographic visibility to verifiable post-quantum evidence.
+SHORT INTRO
+QFL starts with structured cryptographic discovery: identifying what is exposed, how critical it is, and what should move first. The next layer is attestation: turning readiness work into independently verifiable evidence for auditors, regulators, and institutional counterparties.
+The problem: where exposure lives
+Signing-key surfaces · Long-term record exposure · Third-party dependency risk · Regulatory migration pressure
+Design note: This can be a compact horizontal chip strip. It gives the buyer a fast “this is my world” recognition moment before the Discover → Assess → Prepare → Prepare for attestation progression.
+Progression
+DISCOVER
+Map cryptographic dependencies, signing surfaces, retained records, and vendor exposure.
+ASSESS
+Classify quantum-vulnerable risk, migration urgency, and regulatory relevance.
+PREPARE
+Produce a prioritised roadmap, board-ready summary, and procurement-ready outputs.
+PREPARE FOR ATTESTATION
+Structure records, controls, and migration evidence so future attestation can be added cleanly.
+CTA options
+Request Discovery scoping
+Discuss Attestation use case
+Phase 2 flexibility note
+The Phase 2 / Prepare for Attestation section should be architected modularly so it can evolve into a broader readiness and evidence layer over time without disrupting the surrounding homepage structure.
+Design direction
+A progression is preferred:
+Discover → Assess → Prepare → Prepare for attestation
+
+If Phase 2 is not ready, the final Prepare for Attestation step can evolve as the Phase 2 offering matures.
+The design should also work as a primary/secondary card system if that fits the brand better:
+•  primary card: Cryptographic Discovery;
+•  secondary card: Attestation Layer.
+Avoid a layout that breaks if the Attestation element is simplified or evolves later.
+Section 4 — Phase 1 Discovery methodology
+Purpose
+Give institutional buyers confidence that Phase 1 is a real, structured engagement with clear outputs.
+Working copy
+EYEBROW
+Discovery service
+HEADLINE
+Cryptographic Discovery &amp; Risk Assessment
+INTRO
+Most organisations do not yet have a complete view of where vulnerable cryptography sits across systems, records, vendors, and operational workflows. QFL’s Discovery engagement gives regulated teams the visibility needed to prioritise migration and defend decisions.
+Methodology cards
+01 — DISCOVER
+Identify cryptographic exposure across operational systems, signing workflows, retained records, certificate estates, and vendor dependencies.
+Outputs: cryptographic inventory, exposure register, dependency visibility report.
+02 — ASSESS
+Classify risk by exposure type, regulatory relevance, HNDL sensitivity, operational criticality, and migration complexity.
+Outputs: risk-ranked exposure matrix, regulatory mapping summary, executive assessment briefing.
+03 — PREPARE
+Turn the findings into a prioritised migration roadmap with board-ready language and practical next-stage recommendations.
+Outputs: NIST-aligned roadmap, executive summary, procurement and vendor guidance.
+CTA
+See the full methodology
+Design direction
+Three cards, steps, or a horizontal process are all acceptable.
+The section should feel like a serious methodology, not generic service pillars.
+Section 5 — From assessment to evidence
+Purpose
+Introduce Phase 2 as a modular platform/evidence layer without overclaiming product maturity.
+For the homepage concept, this section should be included as the Phase 2 Attestation Layer. The design should keep the layout flexible enough that the section can be simplified or removed later if needed.
+Design note
+Design this as a strong supporting component within the homepage narrative, while ensuring the broader homepage structure remains coherent if the section evolves substantially in future iterations.
+Phase 2 section — working version
+EYEBROW
+The Attestation Layer
+HEADLINE
+Post-Quantum Attestation Layer
+SUBHEADLINE
+Create verifiable, audit-defensible post-quantum evidence records for long-lived signed assets, documents, transactions, and compliance artefacts.
+NARRATIVE
+Discovery shows what is exposed. Attestation creates the evidence layer that proves what was protected, when it was protected, and how it can be independently verified.
+The Attestation Layer is designed for organisations that need more than a migration plan — they need a durable, third-party-verifiable record of post-quantum readiness.
+Capability bullets
+NO SENSITIVE DATA ON-CHAIN
+Customer records remain private. Only hashes, proofs, or verification artefacts move into the evidence layer.
+POST-QUANTUM EVIDENCE TRAIL
+Evidence can be signed, batched, and anchored using post-quantum-aligned cryptographic methods.
+INDEPENDENT VERIFICATION
+Auditors, regulators, or institutional counterparties can verify continuity without depending only on internal assertions.
+SITS ALONGSIDE EXISTING SYSTEMS
+Designed as an evidence layer, not a forced replacement for current HSM, KMS, CA, or document infrastructure.
+QRL-ANCHORED PROVENANCE
+Verification records can anchor into the QRL ecosystem, connecting commercial evidence to post-quantum infrastructure.
+CTA
+Discuss Attestation use case
+SECONDARY
+Explore Attestation Layer
+Visual / motion direction
+This is one of the two strongest cinematic opportunities on the page.
+The visual should communicate:
+Records become independently verifiable evidence anchored to QRL.
+
+Possible narrative arc:
+•  Records / documents / transactions appear.
+•  Records collapse into hashes or proof artefacts.
+•  Evidence is signed or marked through post-quantum-aligned cryptographic logic.
+•  Many records consolidate into a batch / root / evidence structure.
+•  The structure anchors into QRL.
+•  A third-party verification state resolves.
+This is a suggested narrative, not a strict storyboard. The designer can propose a better metaphor if it communicates the same idea.
+Later simplification option
+If QFL decides not to surface Phase 2 strongly at launch, this section can be simplified into a shorter “evidence-ready roadmap” block or removed. The designer does not need to produce separate versions for this first concept — just avoid a layout that becomes difficult to adjust later.
+Section 6 — Who QFL helps
+Purpose
+Let visitors self-identify quickly and route into the most relevant vertical path.
+Working copy
+EYEBROW
+Who QFL helps
+HEADLINE
+Built for organisations operating under long-term trust obligations.
+INTRO
+QFL is designed for institutional environments where cryptographic failure is not only a technical risk, but a regulatory, audit, custody, and continuity problem.
+Buyer cards
+CRYPTO EXCHANGES AND CUSTODIANS
+Discovery: wallet signatures, withdrawal authorisation, custody workflows, signing-key surfaces, and long-lived transaction records.
+Attestation: evidence trails for custody, transaction, and operational integrity.
+CTA: Explore exchange and custody use case
+REGULATED FINANCIAL INSTITUTIONS
+Discovery: cryptographic inventory, board-level migration planning, DORA / FFIEC / NYDFS / NIST-aligned risk language.
+Attestation: audit-defensible evidence for supervisors, internal audit, and procurement review.
+CTA: Explore regulated finance use case
+ENTERPRISE TECHNOLOGY VENDORS
+Discovery: code-signing exposure, vendor-risk pass-through, SBOM / CBOM extension, infrastructure dependencies.
+Attestation: verifiable evidence for customers, auditors, and downstream institutional diligence.
+CTA: Explore technology vendor use case
+SECONDARY LINE
+Do not see your sector? QFL can scope Discovery for other regulated or long-life-signing environments.
+CTA: Discuss fit
+Design direction
+Three cards or tiles. Each card can expose Discovery and Attestation relevance without becoming text-heavy.
+The designer may choose to reveal the second line on hover/interaction or show both in compact form.
+Section 7 — Trust and procurement readiness
+Purpose
+Show that QFL understands institutional diligence: procurement, compliance, security review, legal review, and governance boundaries.
+Working copy
+EYEBROW
+Procurement readiness
+HEADLINE
+Designed for institutional diligence from the first review.
+INTRO
+QFL’s commercial surface is built to give security, procurement, compliance, and legal reviewers a clear view of the firm’s methodology, cryptographic posture, governance boundaries, and readiness status.
+Trust chips / cards
+CRYPTOGRAPHIC PRIMITIVE DISCLOSURE
+Named schemes and per-surface mappings instead of vague “quantum-safe” claims.
+METHODOLOGY TRANSPARENCY
+Discovery phases, deliverables, and NIST IR 8547 alignment published clearly.
+AUDIT AND REVIEW STATUS
+Commercial audit references, review status, and certification posture shown in their current honest state.
+CERTIFICATION ROADMAP
+SOC 2, ISO 27001, eIDAS-target, or other relevant frameworks displayed only with accurate status.
+Suggested status treatment: Held / In progress / Targeted.
+INSURANCE AND SUB-PROCESSORS
+Procurement-relevant operating details surfaced clearly as they are confirmed.
+GOVERNANCE BOUNDARIES
+QFL’s role is separated from the QRL Foundation and the QRL Protocol, with cross-links where appropriate.
+CTA
+View Trust Center
+Design direction
+This should feel like a Trust Center preview, not a marketing logo wall.
+Use status chips, clean cards, or procurement-style evidence blocks. Avoid fake badges or “coming soon” visuals.
+Section 8 — Why this matters now
+Purpose
+Create urgency without fearmongering.
+This is the second major cinematic opportunity on the homepage. It should show the post-quantum transition moving from theory to standards, standards to regulation, regulation to procurement pressure, and finally to the need for evidence.
+Working copy
+EYEBROW
+Why now
+HEADLINE
+The migration window is closing.
+INTRO
+The post-quantum transition is no longer a distant research topic. Standards have landed, regulators are moving, infrastructure providers are setting timelines, and procurement teams are beginning to ask what can be proven.
+Stage copy
+1994 — SHOR’S ALGORITHM
+Quantum computing introduces a future threat to classical public-key cryptography.
+2016 — NIST PQC STANDARDISATION BEGINS
+Post-quantum cryptography moves from academic concern into a formal global standards process.
+2018 — QRL MAINNET LAUNCHES WITH XMSS SIGNATURES
+QRL launches with XMSS post-quantum signature protection, establishing operational provenance before the current migration window.
+2024 — NIST STANDARDS AND MIGRATION GUIDANCE LAND
+NIST finalises FIPS 203 / 204 / 205 and publishes migration planning guidance for post-quantum transition.
+2025 — DORA ENFORCEMENT BEGINS
+Operational resilience and technology-risk governance become live supervisory issues for EU-regulated financial entities.
+2027–2035 — DEADLINES CONVERGE
+CNSA 2.0 expectations, hyperscaler migration targets, NIST milestones, and long-term federal transition horizons compress into the same planning window.
+DAY 0 — WHEN CLASSICAL TRUST ASSUMPTIONS ARE NO LONGER ENOUGH
+After the cryptographic break point, the question is not only whether systems were migrated. It is whether the organisation can prove what was protected, when, and how.
+Resolution line
+Discovery shows what is exposed.
+Attestation turns readiness into verifiable evidence.
+CTA options
+Request Discovery scoping
+Explore Attestation Layer
+Design direction
+This should feel like a scroll-driven corridor or timeline, not a simple list of dates.
+Early milestones can feel more spaced out. Later deadlines should visually compress. The motion should help the viewer feel that the planning window is narrowing.
+Avoid:
+•  countdown clocks;
+•  predicted dates for Day 0;
+•  apocalyptic visuals;
+•  broken locks;
+•  hacker aesthetics;
+•  speculative milestones;
+•  Zond / Layer 2 / protocol roadmap references.
+Section 9 — Resources
+Purpose
+Offer lower-friction actions for buyers who want to evaluate before speaking.
+Working copy
+EYEBROW
+Resources
+HEADLINE
+Explore the methodology behind QFL’s Discovery framework.
+INTRO
+QFL publishes its Discovery approach so institutional teams can understand the assessment structure before entering a commercial conversation.
+Resource cards
+CRYPTOGRAPHIC DISCOVERY METHODOLOGY
+A concise overview of the Discovery process, exposure categories, deliverables, and NIST IR 8547 alignment.
+CTA: Read the methodology
+NIST IR 8547 SELF-ASSESSMENT WORKSHEET
+A practical worksheet for teams beginning to evaluate cryptographic exposure and migration readiness.
+CTA: Download worksheet
+ATTESTATION LAYER BRIEF
+A short briefing on how cryptographic readiness can become verifiable post-quantum evidence.
+CTA: Request Attestation brief
+Optional KPI strip
+Only use if confirmed.
+SINCE 2018
+QRL XMSS operational provenance.
+[X] FRAMEWORKS MAPPED
+Regulatory and standards references used in Discovery methodology.
+[X] PRIMITIVES COVERED
+XMSS, ML-DSA, ML-KEM, SLH-DSA, and related transition surfaces.
+Design direction
+Resource cards should feel like serious methodology artefacts, not newsletter downloads.
+The KPI strip should only appear if QFL has numbers they are comfortable publishing.
+Section 10 — Final CTA
+Purpose
+Close the page with intent-based routing rather than one generic CTA.
+Working copy
+HEADLINE
+Start with visibility. Build toward evidence.
+SUPPORTING COPY
+Most organisations do not yet have a complete view of their cryptographic exposure landscape. QFL helps institutional teams identify vulnerable systems, prioritise operational risk, and prepare evidence that can withstand board, audit, procurement, and regulatory scrutiny.
+CTA router
+REQUEST DISCOVERY SCOPING
+For teams ready to assess cryptographic exposure and define a migration roadmap.
+DISCUSS ATTESTATION USE CASE
+For teams exploring verifiable evidence records for long-lived signed assets, transactions, or compliance artefacts.
+READ THE METHODOLOGY
+For teams that want to evaluate QFL’s Discovery approach before speaking.
+Footer tagline
+Post-quantum cryptographic discovery and migration-readiness for regulated digital infrastructure.
+Footer supporting copy
+Algorithm-explicit cryptographic discovery and migration-readiness advisory aligned to institutional procurement expectations.
+Creative guardrails
+Please avoid:
+•  Web3 / retail crypto visual language;
+•  spinning coins or token motifs;
+•  hacker / glitch / dark cyber visuals;
+•  quantum panic or Q-Day countdown framing;
+•  fake product dashboards for Phase 2;
+•  fake certification badges;
+•  generic “future-proof / unbreakable / 100% secure” claims;
+•  overproduced movie-trailer motion;
+•  generic SaaS template aesthetics.
+The homepage should feel like:
+cinematic institutional security, not static consultancy PDF and not entertainment studio.
+
+Concept deliverable
+For the first concept stage, we are asking for:
+•  desktop homepage concept;
+•  mobile direction for the hero plus one key section;
+•  design the homepage with the Phase 2 Attestation Layer section included, while keeping the layout flexible enough that the section can evolve into a broader readiness and evidence layer over time;
+•  visual direction for the two cinematic moments: Attestation Layer visualisation, and Why this matters now / deadline corridor;
+•  editable source file in the same design tool used for the QFL brand work, preferably Figma.
+The concept does not need to be pixel-final. The goal is a clear design direction that can be reviewed, discussed, and refined.
+Full motion production, full mobile design, and the rest of the site design can be scoped after the homepage concept is approved.

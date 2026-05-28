@@ -1,0 +1,242 @@
+/* ============================================================
+   Quantum Future (QRL) — Design System Tokens
+   Sourced from QRL Brand Guidelines (Figma file: qrl.fig)
+   ============================================================ */
+
+/* -------------------- 1. Web Fonts -------------------- */
+/* TASA Orbiter — display / headlines (substituted: see README) */
+/* Inter Tight — body / UI (Google Fonts) */
+/* Monaspace Neon — technical / code (GitHub Next, OFL) */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500;600;700;800&family=TASA+Orbiter:wght@400;500;600;700&family=TASA+Orbiter+Deck:wght@400;500;600;700&display=swap');
+
+/* Monaspace Neon (GitHub Next, OFL) */
+@font-face {
+  font-family: 'Monaspace Neon';
+  src: url('https://cdn.jsdelivr.net/gh/githubnext/monaspace@v1.101/fonts/webfonts/MonaspaceNeon-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Monaspace Neon';
+  src: url('https://cdn.jsdelivr.net/gh/githubnext/monaspace@v1.101/fonts/webfonts/MonaspaceNeon-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* TASA Orbiter is loaded from Google Fonts via the @import above. */
+
+/* -------------------- 2. Color tokens -------------------- */
+:root {
+  /* Brand grayscale (the QRL scale, light → dark) */
+  --qf-off-white:     #F8F8F6;  /* Grayscale 04 — primary fg on dark */
+  --qf-platinum:      #E5E4E2;  /* Grayscale 03 — secondary fg, dividers */
+  --qf-deep-charcoal: #2B2B2B;  /* Grayscale 02 — page surface */
+  --qf-cod-gray:      #161616;  /* Grayscale 01 — primary background */
+  --qf-black:         #000000;  /* Absolute black — used on x.com card etc. */
+  --qf-white:         #FFFFFF;
+
+  /* Brand gold */
+  --qf-gold:          #D4AF37;  /* Primary accent */
+  --qf-gold-mid:      #C5A052;
+  --qf-gold-deep:     #8B7536;
+  --qf-gold-shadow:   #C88837;  /* observed shadow tint */
+
+  /* Brand gradient (verbatim from guidelines) */
+  --qf-gradient-gold: linear-gradient(180deg, #D4AF37 0%, #C5A052 50%, #8B7536 100%);
+  --qf-gradient-gold-45: linear-gradient(135deg, #D4AF37 0%, #C5A052 50%, #8B7536 100%);
+
+  /* Supporting hues (rare; used in patterns / sample blog cards / charts) */
+  --qf-sage:   #88B271;  /* "Verdant Sage"  */
+  --qf-rust:   #5A2727;  /* "Cabernet" — accent for warnings/legal */
+  --qf-coral:  #F1554C;  /* "Coral" — destructive accent */
+  --qf-violet: #6232FF;  /* "Quantum Violet" */
+  --qf-sky:    #1F9BF0;  /* "Open Sky" — link blue on X card */
+
+  /* Neutral support */
+  --qf-gray-500: #7F7E7D;
+  --qf-gray-400: #80848A;
+  --qf-gray-300: #9DA2B3;
+  --qf-stroke:   rgba(157, 159, 169, 0.20);
+
+  /* -------------------- 3. Semantic tokens -------------------- */
+  /* Foreground */
+  --fg-1: var(--qf-off-white);   /* primary text on dark */
+  --fg-2: var(--qf-platinum);    /* secondary text */
+  --fg-3: rgba(248,248,246,0.60);
+  --fg-4: rgba(248,248,246,0.40);
+  --fg-inverse: var(--qf-cod-gray); /* text on gold / light surfaces */
+  --fg-accent: var(--qf-gold);
+
+  /* Background */
+  --bg-0: var(--qf-deep-charcoal);  /* canvas (page) — #2B2B2B */
+  --bg-1: var(--qf-cod-gray);       /* elevated surface (cards on the page) — #161616 */
+  --bg-2: #1E1E1E;                  /* nested surface */
+  --bg-inverse: var(--qf-off-white);
+  --bg-accent: var(--qf-gold);
+  --bg-accent-grad: var(--qf-gradient-gold);
+
+  /* Borders / dividers */
+  --border-1: var(--qf-stroke);
+  --border-2: rgba(229,228,226,0.30);
+  --divider:  rgba(229,228,226,0.18);
+
+  /* Radii (Figma: 12 / 16 / 22 / 36 / 999) */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 36px;
+  --radius-pill: 999px;
+
+  /* Spacing scale (4-px base, matches Figma 8 / 12 / 16 / 24 / 30 / 48 / 64) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 30px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  /* Shadows */
+  --shadow-soft:   0 2px 6px rgba(0,0,0,0.30);
+  --shadow-card:   0 12px 32px rgba(0,0,0,0.45);
+  --shadow-gold:   0 8px 28px rgba(200,136,55,0.35);
+  --shadow-inner:  inset 0 0 0 1px var(--qf-stroke);
+
+  /* Type — base */
+  --font-display: 'TASA Orbiter', 'Inter Tight', system-ui, sans-serif;
+  --font-body:    'Inter Tight', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  --font-mono:    'Monaspace Neon', 'JetBrains Mono', ui-monospace, Menlo, monospace;
+
+  /* Type scale (from Figma: Header 1 = 60 / Header 2 = 40 / Body = 20 / Caption = 14 / Code = 16) */
+  --fs-display:  120px;
+  --fs-h1:       60px;
+  --fs-h2:       42px;   /* Page/section heads in guideline */
+  --fs-h3:       40px;
+  --fs-h4:       24px;
+  --fs-h5:       20px;
+  --fs-body-lg:  21.5px; /* guideline body */
+  --fs-body:     16px;
+  --fs-caption:  14px;
+  --fs-mono:     16px;
+
+  /* Tracking */
+  --tracking-tight:   -0.03em;
+  --tracking-snug:    -0.02em;
+  --tracking-normal:  0;
+  --tracking-wide:    0.02em;
+  --tracking-wider:   0.06em;
+
+  /* Line-height */
+  --lh-tight:    1.1;
+  --lh-snug:     1.2;
+  --lh-normal:   1.4;
+  --lh-relaxed:  1.5;
+}
+
+/* -------------------- 4. Semantic type roles -------------------- */
+.qf-display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--fs-display);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-1);
+}
+.qf-h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-h1);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-1);
+}
+.qf-h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-h2);
+  line-height: 1.15;
+  color: var(--fg-1);
+}
+.qf-h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-h3);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-2);
+}
+.qf-h4 {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: var(--fs-h4);
+  line-height: 1;
+  color: var(--fg-1);
+}
+.qf-h5 {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: var(--fs-h5);
+  line-height: 1.2;
+  color: var(--fg-1);
+}
+.qf-body-lg {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--fs-body-lg);
+  line-height: 30px;
+  color: var(--fg-1);
+}
+.qf-body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--fs-body);
+  line-height: var(--lh-normal);
+  color: var(--fg-1);
+}
+.qf-caption {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--fs-caption);
+  line-height: var(--lh-normal);
+  color: var(--fg-2);
+}
+.qf-eyebrow {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--fg-3);
+}
+.qf-mono, code, .qf-code {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: var(--fs-mono);
+  letter-spacing: var(--tracking-snug);
+  color: var(--fg-1);
+}
+
+/* -------------------- 5. Base element roles -------------------- */
+.qf-on-dark { background: var(--bg-0); color: var(--fg-1); }
+.qf-card    {
+  background: var(--bg-1);
+  border-radius: var(--radius-md);
+  color: var(--fg-1);
+}
+.qf-card-elev {
+  background: var(--bg-1);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--border-1);
+}
+.qf-gold-surface {
+  background: var(--bg-accent-grad);
+  color: var(--fg-inverse);
+}
